@@ -1,6 +1,6 @@
 # Cinema for Android TV
 
-[Download Cinema-TV.apk](https://github.com/pluviotech/cinema-tv/releases/latest/download/Cinema-TV.apk) · [Release notes for 1.2.34 (37)](https://github.com/pluviotech/cinema-tv/releases/tag/android-1.2.34)
+[Download Cinema-TV.apk](https://github.com/pluviotech/cinema-tv/releases/latest/download/Cinema-TV.apk) · [Release notes for 1.2.36 (39)](https://github.com/pluviotech/cinema-tv/releases/tag/android-1.2.36)
 
 Install directly on Android TV or Google TV with Android 7.0 or later, or on a Fire TV running Fire OS 6, 7 or 8. The APK supports ARMv7 and ARM64. Amazon Appstore releases are separate. This APK does not run on Vega OS.
 
